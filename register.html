@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orador - Regjistrohu (Register)</title>
+  </head>
+  <body>
+    <header class="header-kryesor">
+      <div class="logo">
+        <h1>ORADOR</h1>
+      </div>
+      <nav class="navigimi">
+        <ul>
+          <li><a href="index.html" class="aktiv">Ballina</a></li>
+          <li><a href="artikujt.html">Artikujt</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="login.html">Kyçu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="forma-kart">
+        <h2>Krijo Llogari te Re</h2>
+        <p>Behuni pjese e blogut tone te oreve te dores</p>
+
+        <form action="#" method="post" class="formular">
+          <div class="input-grup">
+            <label for="emri-reg">Emri:</label>
+            <input
+              type="text"
+              id="emri-reg"
+              name="emri"
+              maxlength="30"
+              required
+            />
+          </div>
+
+          <div class="input-grup">
+            <label for="fjalekalimi-reg">Fjalekalimi:</label>
+            <input
+              type="password"
+              id="fjalekalimi-reg"
+              name="password"
+              required
+            />
+          </div>
+
+          <div class="input-grup">
+            <label>Gjinia:</label>
+            <div class="opsione-inline">
+              <input
+                type="radio"
+                id="mashkull"
+                name="gjinia"
+                value="M"
+                checked
+              />
+              <label for="mashkull">Mashkull</label>
+
+              <input type="radio" id="femer" name="gjinia" value="F" />
+              <label for="femer">Femer</label>
+            </div>
+          </div>
+
+          <div class="input-grup">
+            <label for="qyteti">Qyteti:</label>
+            <select name="qyteti" id="qyteti">
+              <option value="Prishtine">Prishtine</option>
+              <option value="Prizren">Prizren</option>
+              <option value="Peje">Peje</option>
+              <option value="Gjilan">Gjilan</option>
+              <option value="Ferizaj">Ferizaj</option>
+              <option value="Mitrovice">Mitrovice</option>
+              <option value="Gjakove">Gjakove</option>
+            </select>
+          </div>
+
+          <div class="input-grup checkbox-rresht">
+            <input type="checkbox" id="kushtet" name="kushtet" required />
+            <label for="kushtet"
+              >Pajtohem me rregullat dhe kushtet e perdorimit</label
+            >
+          </div>
+
+          <button type="submit" class="butoni-kryesor">Krijo llogarine</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer-kryesor">
+      <p>2026 ORADOR</p>
+    </footer>
+  </body>
+</html>
