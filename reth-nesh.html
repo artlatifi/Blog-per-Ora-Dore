@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orador - Rreth Nesh & Kontakt</title>
+  </head>
+  <body>
+    <header class="header-kryesor">
+      <div class="logo">
+        <h1>ORADOR</h1>
+      </div>
+      <nav class="navigimi">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="artikujt.html">Artikujt</a></li>
+          <li><a href="reth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="login.html">Kycu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="permbajtja-kryesore">
+      <main>
+        <section class="bllok-prezantim">
+          <h2>Misioni Yne ne ORADOR</h2>
+          <p>
+            Orador eshte themeluar me qellimin e vetem per te krijuar nje
+            komunitet edukues rreth oreve, teknikes dhe stilit ne rajonin tone.
+          </p>
+        </section>
+
+        <section class="form-seksion">
+          <h2>Na Dergoni nje Mesazh</h2>
+          <form action="#" method="post" class="formular">
+            <div class="input-grup">
+              <label for="emri-kontakt">Emri dhe Mbiemri:</label>
+              <input type="text" id="emri-kontakt" name="emri" required />
+            </div>
+
+            <div class="input-grup">
+              <label for="email-kontakt">Email Adresa:</label>
+              <input type="email" id="email-kontakt" name="email" required />
+            </div>
+
+            <div class="input-grup">
+              <label for="tema">Arsyeja e kontaktit:</label>
+              <select name="tema" id="tema">
+                <option value="pyetje">Pyetje te pergjithshme</option>
+                <option value="bashkepunim">Bashkepunim / Marketing</option>
+                <option value="sugjerim">Sugjerim per ore te reja</option>
+              </select>
+            </div>
+
+            <div class="input-grup">
+              <label for="mesazhi">Mesazhi:</label>
+              <textarea
+                name="mesazhi"
+                id="mesazhi"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="butoni - kryesor">
+              Dergo Mesazhin
+            </button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <p>2026 ORADOR</p>
+    </footer>
+  </body>
+</html>
