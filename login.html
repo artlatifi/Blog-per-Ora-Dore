@@ -6,65 +6,66 @@
     <title>Orador Kycu (Login)</title>
     <link rel="stylesheet" type="text/css" href="css/style.css" />
   </head>
+  <body>
+    <header class="header-kryesor">
+      <div class="logo">
+        <h1>ORA<span>DOR</span></h1>
+      </div>
+      <nav class="navigimi">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="artikujt.html">Artikujt</a></li>
+          <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+          <li><a href="login.html" class="aktiv">Kycu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="autentikim-kontejner">
+      <section class="forma-kart">
+        <h2>Kycu ne Llogarine Tende</h2>
+        <p>Miresevini perseri ne komunitetin tone te oretarise</p>
 
-  <header class="header-kryesor">
-    <div class="logo">
-      <h1>ORA<span>DOR</span></h1>
-    </div>
-    <nav class="navigimi">
-      <ul>
-        <li><a href="index.html">Ballina</a></li>
-        <li><a href="artikujt.html">Artikujt</a></li>
-        <li><a href="reth-nesh.html">Rreth Nesh</a></li>
-        <li><a href="login.html">Kycu</a></li>
-        <li><a href="register.html">Regjistrohu</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <section class="forma-kart">
-      <h2>Kycu ne Llogarine Tende</h2>
-      <p>Miresevini perseri ne komunitetin tone te oretarise</p>
+        <form action="#" method="post" class="formular">
+          <div class="input-grup">
+            <label for="email-login">Email Adresa:</label>
+            <input
+              type="email"
+              id="email-login"
+              name="email"
+              placeholder="shembull@domain.com"
+              required
+            />
+          </div>
 
-      <form action="#" method="post" class="formular">
-        <div class="input-grup">
-          <label for="email-login">Email Adresa:</label>
-          <input
-            type="email"
-            id="email-login"
-            name="email"
-            placeholder="shembull@domain.com"
-            required
-          />
-        </div>
+          <div class="input-grup fjalekalimi-mbajtes">
+            <label for="fjalekalimi-login">Fjalekalimi:</label>
+            <input
+              type="password"
+              id="fjalekalimi-login"
+              name="password"
+              placeholder="Shkruani fjalekalimin..."
+              required
+            />
+            <button type="button" class="btn-shfaq-fjalekalimin">Shfaq</button>
+          </div>
 
-        <div class="input-grup fjalekalimi-mbajtes">
-          <label for="fjalekalimi-login">Fjalekalimi:</label>
-          <input
-            type="password"
-            id="fjalekalimi-login"
-            name="password"
-            placeholder="Shkruani fjalekalimin..."
-            required
-          />
-          <button type="button" class="btn-shfaq-fjalekalimin">Shfaq</button>
-        </div>
+          <div class="input-grup checkbox-rresht">
+            <input type="checkbox" id="kujto" name="me_mbaj_mend" />
+            <label for="kujto">Me mbaj mend ne kete pajisje</label>
+          </div>
 
-        <div class="input-grup checkbox-rresht">
-          <input type="checkbox" id="kujto" name="me_mbaj_mend" />
-          <label for="kujto">Me mbaj mend ne kete pajisje</label>
-        </div>
+          <button type="submit" class="butoni-kryesor btn-plot">Kycy</button>
 
-        <button type="submit" class="butoni-kryesor btn-plot">Kycy</button>
+          <p class="link-ndihmes">
+            Nuk keni llogari? <a href="register.html">Regjistrohuni ketu</a>.
+          </p>
+        </form>
+      </section>
+    </main>
 
-        <p class="link-ndihmes">
-          Nuk keni llogari? <a href="register.html">Regjistrohuni ketu</a>.
-        </p>
-      </form>
-
-      <footer class="footer-kryesor">
-        <p>2026 ORADOR</p>
-      </footer>
-    </section>
-  </main>
+    <footer class="footer-kryesor">
+      <p>2026 ORADOR</p>
+    </footer>
+  </body>
 </html>
