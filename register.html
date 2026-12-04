@@ -8,7 +8,7 @@
   <body>
     <header class="header-kryesor">
       <div class="logo">
-        <h1>ORADOR</h1>
+        <h1>ORA<span>DOR</span></h1>
       </div>
       <nav class="navigimi">
         <ul>
@@ -21,10 +21,10 @@
       </nav>
     </header>
 
-    <main>
+    <main class="autentikim-kontejner">
       <section class="forma-kart">
         <h2>Krijo Llogari te Re</h2>
-        <p>Behuni pjese e blogut tone te oreve te dores</p>
+        <p class="nenshkrim">Behuni pjese e blogut tone te oreve te dores</p>
 
         <form action="#" method="post" class="formular">
           <div class="input-grup">
@@ -38,7 +38,7 @@
             />
           </div>
 
-          <div class="input-grup">
+          <div class="input-grup fjalekalimi-mbajtes">
             <label for="fjalekalimi-reg">Fjalekalimi:</label>
             <input
               type="password"
@@ -46,6 +46,7 @@
               name="password"
               required
             />
+            <button type="button" class="btn-shfaq-fjalekalimin">Shfaq</button>
           </div>
 
           <div class="input-grup">
@@ -85,7 +86,9 @@
             >
           </div>
 
-          <button type="submit" class="butoni-kryesor">Krijo llogarine</button>
+          <button type="submit" class="butoni-kryesor btn-plot">
+            Krijo llogarine
+          </button>
 
           <p class="link-ndihmes">
             Keni llogari? <a href="login.html">Kycuni ketu</a>.
