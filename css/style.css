@@ -125,3 +125,163 @@ a {
   padding: 8px 0;
   border-bottom: 1px solid #f1f2f6;
 }
+
+.artikull-detaj,
+.bllok-prezantim,
+.form-seksion {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #dcdde1;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.tabela-krahasim {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.tabela-krahasim th,
+.tabela-krahasim td {
+  border: 1px solid #dcdde1;
+  padding: 12px;
+  text-align: left;
+}
+
+.tabela-krahasim th {
+  background-color: #1a252f;
+  color: #ffffff;
+}
+
+.tabela-krahasim tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.qelize-shenim {
+  font-style: italic;
+  font-size: 13px;
+  background-color: #f1f2f6;
+}
+
+.autentikim-kontejner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+}
+
+.forma-kart {
+  background: #ffffff;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border: 1px solid #dcdde1;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.forma-kart h2 {
+  color: #1a252f;
+  margin-bottom: 5px;
+}
+
+.nenshkrim {
+  font-size: 14px;
+  color: #718093;
+  margin-bottom: 20px;
+}
+
+.input-grup {
+  margin-bottom: 15px;
+}
+
+.input-grup label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ced6e0;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #c5a059;
+}
+
+.fjalekalimi-mbajtes {
+  position: relative;
+}
+
+.btn-shfaq-fjalekalimin {
+  position: absolute;
+  right: 5px;
+  top: 28px;
+  background: #e4e7eb;
+  border: none;
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.checkbox-resht {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-resht label {
+  margin-bottom: 0;
+  font-weight: normal;
+}
+
+.opsioni-inline {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.butoni-kryesor {
+  background-color: #1a252f;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.link-ndihmes {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.link-ndihmes a {
+  color: #c5a059;
+  font-weight: bold;
+}
+
+.footer-kryesor {
+  background-color: #1a252f;
+  color: #ffffff;
+  text-align: cetner;
+  padding: 20px 0;
+  margin-top: 50px;
+  font-size: 14px;
+}
